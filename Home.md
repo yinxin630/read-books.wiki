@@ -1,0 +1,37 @@
+# 我曾经读过的那些书：
+从高中开始就喜欢上了计算机，对黑客很痴迷（嘿嘿），到大学开始学习计算机课程后，发现老师的课程很慢，而且教程的内容不是很深，于是喜欢上了自己读书学习，从此走上不归路。。。（T_T 买书花了好多大洋。）
+
+大一：  
+[C Primer Plus](http://book.douban.com/subject/1240002/) C语言最佳入门书  
+[C程序设计语言](http://book.douban.com/subject/1139336/) C语言之父出品  
+[C专家编程](http://book.douban.com/subject/2377310/) 进阶内容，很容易读懂  
+[C陷阱与缺陷](http://book.douban.com/subject/2778632/) C里面的坑还是不少的  
+[C和指针](http://book.douban.com/subject/3012360/)  
+[C++ Primer Plus](http://book.douban.com/subject/1231875/) 跟C那本是一系列的  
+
+大二：  
+[C++ Primer 中文版](http://book.douban.com/subject/1767741/) 最值得推荐的C++入门书，比C++PP的内容要难  
+[数据结构](http://book.douban.com/subject/1886174/) 从此入了OJ坑  
+[数据结构与算法分析](http://book.douban.com/subject/1139426/) 偏向于问题分析  
+[算法导论](http://book.douban.com/subject/1885170/) 神书！！读过三遍，读完过一次，有些概念至今不懂。。（哭。）  
+[深入理解计算机系统](http://book.douban.com/subject/5333562/) 偏底层的东西  
+[算法竞赛入门经典](http://book.douban.com/subject/4138920/) 国产好书，竞赛必备  
+[Windows程序设计](http://book.douban.com/subject/5273955/) 太厚了，没读完。。  
+[Go 语言程序设计](http://book.douban.com/subject/25919900/) 在公司学习golang的时候读了一遍。
+[Pro.Git-中文版](http://book.douban.com/subject/3420144/) 完整的学习Git工具    
+
+大三：  
+[C#高级编程](http://book.douban.com/subject/3344305/) 入了C#的坑。。大部头，读了很久  
+[鸟哥的Linux私房菜](http://book.douban.com/subject/4889838/) linux入门书  
+[WPF编程宝典](http://book.douban.com/subject/3988968/) 粗略看了前几章。。只会简单使用wpf  
+[Java语言程序设计（基础篇）](http://book.douban.com/subject/6529833/) C#前途暗淡。。又入了Java坑。ƪ(‾￣o￣”)ʃ  
+[Java语言程序设计（进阶篇）](http://book.douban.com/subject/6529835/) 接上本。  
+
+大四：  
+[JavaScript权威指南](http://book.douban.com/subject/2228378/)  开始进入web坑，html也读过一本，内容不太好，不如去w3school学  
+[Web全栈工程师的自我修养](http://book.douban.com/subject/26598045/)  心灵鸡汤，人生指导  
+[ECMAScript 6入门](http://es6.ruanyifeng.com/)  JavaScript的重大更新！！  
+[如何变得有思想](http://book.douban.com/subject/26268552/) 哲理  
+[Node.js开发实战详解](http://book.douban.com/subject/25879763/) 入门实战书  
+[Node.js实战](http://book.douban.com/subject/25870705/) 入门学习  
+[Node.js开发指南](http://book.douban.com/subject/10789820/) 内容简单。。还是入门书  
