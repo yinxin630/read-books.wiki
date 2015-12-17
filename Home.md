@@ -26,6 +26,7 @@
 [WPF编程宝典](http://book.douban.com/subject/3988968/) 粗略看了前几章。。只会简单使用wpf  
 [Java语言程序设计（基础篇）](http://book.douban.com/subject/6529833/) C#前途暗淡。。又入了Java坑。ƪ(‾￣o￣”)ʃ  
 [Java语言程序设计（进阶篇）](http://book.douban.com/subject/6529835/) 接上本。  
+[大话设计模式](http://book.douban.com/subject/2334288/) 各个例子都生动有趣    
 
 大四：  
 [JavaScript权威指南](http://book.douban.com/subject/2228378/)  开始进入web坑，html也读过一本，内容不太好，不如去w3school学  
