@@ -24,7 +24,7 @@
 [C#高级编程](http://book.douban.com/subject/3344305/) 入了C#的坑。。大部头，读了很久  
 [鸟哥的Linux私房菜](http://book.douban.com/subject/4889838/) linux入门书  
 [WPF编程宝典](http://book.douban.com/subject/3988968/) 粗略看了前几章。。只会简单使用wpf  
-[http://book.douban.com/subject/10510747/](计算机网络) 我是网络工程专业，书很不错，适合用于完整的了解计算机网络，奈何兴趣缺乏。。  
+[计算机网络](http://book.douban.com/subject/10510747/) 我是网络工程专业，书很不错，适合用于完整的了解计算机网络，奈何兴趣缺乏。。  
 [Java语言程序设计（基础篇）](http://book.douban.com/subject/6529833/) C#前途暗淡。。又入了Java坑。ƪ(‾￣o￣”)ʃ  
 [Java语言程序设计（进阶篇）](http://book.douban.com/subject/6529835/) 接上本。  
 [Java编程思想](http://book.douban.com/subject/2130190/) 必读书！但是内容较生硬，不适合初学者  
