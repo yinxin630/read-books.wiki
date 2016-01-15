@@ -17,7 +17,7 @@
 [深入理解计算机系统](http://book.douban.com/subject/5333562/) 偏底层的东西  
 [算法竞赛入门经典](http://book.douban.com/subject/4138920/) 国产好书，竞赛必备  
 [Windows程序设计](http://book.douban.com/subject/5273955/) 太厚了，没读完。。  
-[Go 语言程序设计](http://book.douban.com/subject/25919900/) 在公司学习golang的时候读了一遍。
+[Go 语言程序设计](http://book.douban.com/subject/25919900/) 在公司学习golang的时候读了一遍。 
 [Pro.Git-中文版](http://book.douban.com/subject/3420144/) 完整的学习Git工具    
 
 大三：  
