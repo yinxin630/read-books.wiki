@@ -41,6 +41,6 @@
 [深入浅出Node.js](https://book.douban.com/subject/25768396/) 内容很深入，颇具指导意义，不过笔者的版本跟现在差距略大  
 [图解TCP/IP ](https://book.douban.com/subject/24737674/) 网络入门书（我可是网络工程专业诶~）  
 
-2016：
+2016：  
 [图解HTTP](https://book.douban.com/subject/25863515/) 入门书，适合0基础阅读   
 [编写可读代码的艺术](http://book.douban.com/subject/10797189/) 很实用的内容  
