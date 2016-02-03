@@ -44,5 +44,5 @@
 2016：  
 [图解HTTP](https://book.douban.com/subject/25863515/) 入门书，适合0基础阅读   
 [编写可读代码的艺术](http://book.douban.com/subject/10797189/) 很实用的内容  
-[RESTful Web APIs中文版](http://book.douban.com/subject/25909247/)  讲解了真正意义上的Restful风格，具有指导意义
+[RESTful Web APIs中文版](http://book.douban.com/subject/25909247/)  讲解了真正意义上的Restful风格，具有指导意义  
 [MongoDB权威指南（第2版）](http://book.douban.com/subject/25798102/)  全面系统的讲解了MongoDB的黑科技  
